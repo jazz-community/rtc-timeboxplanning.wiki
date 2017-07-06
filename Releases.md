@@ -1,4 +1,5 @@
 currently we are working on version **3.11.0**
+
 what you can expect ...
 - Frame Latest: the last modified WI will be framed in bold
 - Multi drag&drop: draw a scenario and decide later if you want to save it
@@ -13,8 +14,7 @@ what you can expect ...
   - or "smart", i.e. the Widget is taking the best option
 - plus significant performance improvements
  
- 
- 
+
 
 version **3.0.4** has been released after IBM InterConnect 2017 in March 
 
