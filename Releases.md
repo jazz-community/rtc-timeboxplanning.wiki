@@ -12,9 +12,9 @@ what you can expect ...
   - according to the FEATURE's "Actual Story Points" field
   - or "smart", i.e. the Widget is taking the best option
 - plus significant performance improvements
-
-
-
+ 
+ 
+ 
 
 version **3.0.4** has been released after IBM InterConnect 2017 in March 
 
