@@ -1,4 +1,5 @@
 currently we are working on version **3.11.0**
+what you can expect ...
 - Frame Latest: the last modified WI will be framed in bold
 - Multi drag&drop: draw a scenario and decide later if you want to save it
 - drag new dependencies with your mouse or on your touchscreen
@@ -11,6 +12,7 @@ currently we are working on version **3.11.0**
   - according to the FEATURE's "Actual Story Points" field
   - or "smart", i.e. the Widget is taking the best option
 - plus significant performance improvements
+
 
 
 
