@@ -2,8 +2,8 @@ currently we are working on version **3.11.0**
 - you will be able to highlight the ENABLERs
 - you can decide how the hight in Story Points of the PROGRAM LEVEL WI shall be visualized
   - sum of the child TEAM LEVEL WIs (typically the STORIES)
-  - according to the FEATUREs "Estimated Story Points" field
-  - according to the FEATUREs "Actual Story Points" field
+  - according to the FEATURE's "Estimated Story Points" field
+  - according to the FEATURE's "Actual Story Points" field
   - or "smart", i.e. the Widget is taking the best option
 
 
