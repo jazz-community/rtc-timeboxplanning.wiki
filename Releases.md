@@ -8,4 +8,5 @@ currently we are working on version **3.11.0**
 
 
 version **3.0.4** has been released after IBM InterConnect 2017 in March 
-[release info](https://timeboxplanning.wordpress.com/2017/02/03/speed-up-safe-program-increment-planning-with-the-new-rtc-dependency-board-widget-v3-with-integrated-absence-management/)
+
+-> [release info](https://timeboxplanning.wordpress.com/2017/02/03/speed-up-safe-program-increment-planning-with-the-new-rtc-dependency-board-widget-v3-with-integrated-absence-management/)
