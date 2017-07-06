@@ -1,10 +1,16 @@
 currently we are working on version **3.11.0**
+- Frame Latest: the last modified WI will be framed in bold
+- Multi drag&drop: draw a scenario and decide later if you want to save it
+- drag new dependencies with your mouse or on your touchscreen
+- choose any queries cross-Project-Area
+- merge Iterations with the exactly the same name from queries cross-project-area (as an option)
 - you will be able to highlight the ENABLERs
 - you can decide how the hight in Story Points of the PROGRAM LEVEL WI shall be visualized
   - sum of the child TEAM LEVEL WIs (typically the STORIES)
   - according to the FEATURE's "Estimated Story Points" field
   - according to the FEATURE's "Actual Story Points" field
   - or "smart", i.e. the Widget is taking the best option
+- plus significant performance improvements
 
 
 
