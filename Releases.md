@@ -2,7 +2,7 @@ currently we are working on version **3.11.0**
 
 what you can expect ...
 - Frame Latest: the last modified WI will be framed in bold
-- Multi drag&drop: draw a scenario and decide later if you want to save it
+- Multi drag&drop: draw a scenario and decide later to save or discard
 - drag new dependencies with your mouse or on your touchscreen
 - choose any queries cross-Project-Area
 - merge Iterations with the exactly the same name from queries cross-project-area (as an option)
